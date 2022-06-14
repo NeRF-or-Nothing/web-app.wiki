@@ -1,7 +1,7 @@
 # Welcome to the web-app wiki!
-### sub-project leader
+### Sub Project Lead
 Sam DeMarrais
 
-### sub-project contributor
+### Sub Project Contributors
 JiaWei Zhao\
 Grey Ding
